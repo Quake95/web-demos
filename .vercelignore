@@ -2,3 +2,5 @@ test/
 docs/
 scripts/
 .env.example
+.claude/
+CLAUDE.md
